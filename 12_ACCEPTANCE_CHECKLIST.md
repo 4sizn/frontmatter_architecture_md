@@ -1,0 +1,37 @@
+# Acceptance Checklist
+
+- [ ] UUID와 Semantic Key 역할이 분리되어 있다.
+- [ ] Resource Reference 용어를 사용한다.
+- [ ] schemaVersion과 resourceVersion이 분리되어 있다.
+- [ ] resourceVersion 증가 조건이 명확하다.
+- [ ] specVersion을 불필요하게 도입하지 않았다.
+- [ ] aliases와 previousKeys가 분리되어 있다.
+- [ ] Resolver 우선순위가 deterministic하다.
+- [ ] Scope가 key에 섞이지 않는다.
+- [ ] Overlay precedence가 명시되어 있다.
+- [ ] 동일 scope Overlay 충돌 정책이 있다.
+- [ ] Resolved Resource가 transient임이 명시되어 있다.
+- [ ] Requirement/Decision/Constraint가 필요 시 독립 Resource로 사용 가능하다.
+- [ ] Relation Vocabulary가 중앙 관리된다.
+- [ ] Relation hard/soft 속성을 Registry가 소유한다.
+- [ ] Relation Matrix가 있다.
+- [ ] Cardinality 규칙을 지원한다.
+- [ ] Lifecycle transition 검증이 있다.
+- [ ] Schema Registry가 SSOT다.
+- [ ] Contract Release가 하나의 버전으로 묶인다.
+- [ ] RFC 절차가 있다.
+- [ ] Harness regression fixture가 있다.
+- [ ] AI 작업 후 validation이 강제된다.
+- [ ] CI merge gate가 있다.
+- [ ] Stale Overlay 감지가 있다.
+- [ ] Migration/Deprecated 정책이 있다.
+- [ ] Common promotion lifecycle이 있다.
+- [ ] Derived Registry/Graph를 재생성할 수 있다.
+- [ ] 등록된 모든 type에 spec-schema가 있다 (experimental 제외).
+- [ ] spec 내부에 Resource Reference가 없다.
+- [ ] scope.maturity와 status 허용 조합이 검증된다.
+- [ ] Overlay patch 필드 허용표가 강제된다 (relations는 add/remove만).
+- [ ] relation target이 항상 `{type}:{key}` 완전형이다.
+- [ ] Key Family 정책과 resolver hint를 Registry가 소유한다.
+- [ ] L1/L2 증분 + L3 전역 검증 구조다.
+- [ ] staleness 판정에 working tree fingerprint가 포함된다.
